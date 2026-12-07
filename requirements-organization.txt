@@ -1,0 +1,2 @@
+# Optional organization source adapter and its pinned Hygiene validator.
+jsonschema[format]==4.26.0

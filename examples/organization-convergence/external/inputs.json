@@ -1,0 +1,303 @@
+{
+  "assessment_as_of": "2026-12-07T00:00:00Z",
+  "capability_bindings": [
+    {
+      "capability_id": "architecture-context",
+      "contract_version": "2.0.0",
+      "lock_ids": [
+        "schema-architecture-context"
+      ],
+      "mode": "pace-lock",
+      "native_id": "egohygiene.repository-context/v2",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "repository-bootstrap",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "community-health",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "empathy/repository-foundation",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "aether-agents",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "skill/create-decisions-document",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "realm-devcontainer",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "base",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "relay-ci",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "relay.repository-continuity-preflight-profile/v1",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "egolint-quality",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "EGOLINT_REPOSITORY_CONTINUITY",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "identity-cli",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "identity",
+      "repository": "example-consumer/private"
+    },
+    {
+      "capability_id": "architecture-context",
+      "contract_version": "2.0.0",
+      "lock_ids": [
+        "schema-architecture-context"
+      ],
+      "mode": "pace-lock",
+      "native_id": "egohygiene.repository-context/v2",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "repository-bootstrap",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "community-health",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "empathy/repository-foundation",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "aether-agents",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "skill/create-decisions-document",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "realm-devcontainer",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "base",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "relay-ci",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "relay.repository-continuity-preflight-profile/v1",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "egolint-quality",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "EGOLINT_REPOSITORY_CONTINUITY",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "identity-cli",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "identity",
+      "repository": "example-consumer/shared"
+    },
+    {
+      "capability_id": "architecture-context",
+      "contract_version": "2.0.0",
+      "lock_ids": [
+        "schema-architecture-context"
+      ],
+      "mode": "pace-lock",
+      "native_id": "egohygiene.repository-context/v2",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "repository-bootstrap",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "community-health",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "empathy/repository-foundation",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "aether-agents",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "skill/create-decisions-document",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "realm-devcontainer",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "base",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "relay-ci",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "relay.repository-continuity-preflight-profile/v1",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "egolint-quality",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "EGOLINT_REPOSITORY_CONTINUITY",
+      "repository": "example-consumer/unavailable"
+    },
+    {
+      "capability_id": "identity-cli",
+      "contract_version": null,
+      "lock_ids": [],
+      "mode": "owner-context",
+      "native_id": "identity",
+      "repository": "example-consumer/unavailable"
+    }
+  ],
+  "consumer_id": "example.consumer",
+  "distribution": {
+    "id": "egohygiene.foundation-source",
+    "sha256": "ad1dc880eadf1ca14c691d95134174c47805a405514c98d8968c8e370dcc2ae4",
+    "version": "1.0.0-alpha.1"
+  },
+  "health_catalog": {
+    "adapter": "observatory-health-index-fields-only",
+    "contract": "https://egohygiene.io/schemas/hygiene/repository-catalog.v1.schema.json",
+    "path": "organization.health-catalog.json",
+    "sha256": "beeb5091c8c8cfbc86a93e1082bfa8a28148b51fd7a0fff0bf5d91714bcaaa74"
+  },
+  "manifest": {
+    "path": "fleet.manifest.json",
+    "sha256": "cb7af2875089a6c3ae273408fe85a33d1b6133c7621c2e601ec4b9cb37e79f00"
+  },
+  "native_inputs": [
+    {
+      "contract": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "kind": "foundation_manifest",
+      "path": "private.foundation.json",
+      "repository": "example-consumer/private",
+      "sha256": "eff8084a1bfb0915ed40208d7a8651f2f84b61b623db0dab5126a1e18c4209f7"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "current_lock",
+      "path": "private.current.json",
+      "repository": "example-consumer/private",
+      "sha256": "5540755a569a724fb1c21c5a67905b670e9ae1a7797cbc461e912130aba31fe8"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "desired_lock",
+      "path": "private.desired.json",
+      "repository": "example-consumer/private",
+      "sha256": "b690f5d80020e9cfe12fee23b941b67b630d4db71648cb648082091c21b5be20"
+    },
+    {
+      "contract": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "kind": "foundation_manifest",
+      "path": "shared.foundation.json",
+      "repository": "example-consumer/shared",
+      "sha256": "10218e7760814400adca4422650685507324c9ef4f3ecb8113531be26aeeab2a"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "current_lock",
+      "path": "shared.current.json",
+      "repository": "example-consumer/shared",
+      "sha256": "90b290e685c44dcf2efd01c890fdd54bfca5b5a245eabb678aee6ce8697006a4"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "desired_lock",
+      "path": "shared.desired.json",
+      "repository": "example-consumer/shared",
+      "sha256": "8aa863fb4235cb5a3c2d562c9ce0ba0bc6b5f238ba456703d72798645874e102"
+    },
+    {
+      "contract": "https://egohygiene.io/schemas/holon/foundation-manifest.v1.schema.json",
+      "kind": "foundation_manifest",
+      "path": "unavailable.foundation.json",
+      "repository": "example-consumer/unavailable",
+      "sha256": "3fbfcc91d3e3df1378dcedafd7c5fc21592c139f25a764452fbcad57c31863a3"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "current_lock",
+      "path": "unavailable.current.json",
+      "repository": "example-consumer/unavailable",
+      "sha256": "9d05a2b33f7c16f52c322e79771aaa417b08d7885cdedb3aeb7e889d29af8e54"
+    },
+    {
+      "contract": "egohygiene.pace.lock/v1",
+      "kind": "desired_lock",
+      "path": "unavailable.desired.json",
+      "repository": "example-consumer/unavailable",
+      "sha256": "67973dfd91f762047830603e6e44c1452d7424ab6ded1906b6f2136dc39333f3"
+    }
+  ],
+  "observation": {
+    "contract": "https://schemas.egohygiene.io/observatory/organization-snapshot.v1alpha1.schema.json",
+    "path": "organization.snapshot.json",
+    "sha256": "9fc120d0c06ba4429d713d1297b06c0b64febf2df8eccd8b1de871c0bea13f2f"
+  },
+  "profile": {
+    "id": "example.consumer",
+    "sha256": "c1a78092f65efc70144ecedd766ad5306632c1122a00f7cf6fb98ef5c36acb07",
+    "version": "1.0.0-alpha.1"
+  },
+  "repository_catalog": {
+    "adapter": "realm-workspace-identity-index",
+    "contract": "https://schemas.egohygiene.io/realm/consumer-workspace-catalog.v1.schema.json",
+    "path": "catalog.json",
+    "sha256": "a1b7e0d977f45951af5a17efaaddc8af1abdef7fb60c87f0a5a3127a925028c0"
+  },
+  "schema_version": "egohygiene.pace.organization-input/v1alpha1",
+  "state_sha256": "60cff4619315c515ed487ee1e1a9a43cc37798a0fb10b2a58525dd4d667a16af",
+  "visibility": "private"
+}
