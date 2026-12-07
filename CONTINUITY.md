@@ -7,27 +7,25 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-11-14T04:35:13Z'
+  updated_at: '2026-12-07T19:45:28Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without
-    executing configuration, inferring conformance or rewriting history.
+  purpose: Add a single-consumer offline organization source planner over the existing native drift engine
+    with exact portable/native bindings and no proposal authority.
   includes:
-  - Reuse the existing bounded source-lock boundary for captured commitlint, Commitizen, hooks, Taskfile,
-    workflow, package-script and merge-policy observations.
-  - Malformed/conflicting adapter sources and unknown/missing captures stay explicit. Compatibility,
-    adoption and enforcement remain not-assessed; accepted target authority requires an explicit immutable
-    pin.
-  - The shared exclusive receipt writer now uses owner-only0600 permissions, including under umask022,
-    protecting private output for both observers when composed.
-  excludes: &id001
-  - The fictional fixture is not an actual organization inventory. Full fleet collection and the named
-    real repository divergence reconciliation remain open under21.
-  - Canonical policy/validator adoption, chosen risk pilots, reviewed rollout PRs, rulesets and ratchet/enforce
-    waves are separate later gates; no history or provider settings are changed.
+  - Closed proposed alpha inputs/output bind consumer, profile, distribution, state, Realm catalog and
+    native owner references.
+  - Retain and verify exact owner source/schema/input bytes; reuse native drift/risk/dependency-order
+    logic.
+  - A shared fictional Organization source bundle flows unchanged through Realm and Observatory into Pace;
+    a User fixture remains independently scoped.
+  excludes:
+  - Complete released platform qualification, full native capability mapping and actual private Incompris
+    rollout remain open under Pace24.
+  - No candidate application, provider proposal, publication or merge interface is added.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -36,67 +34,87 @@ scope:
   - continuity-checkpoint
   canonical_sources:
   - CONTINUITY.md
-  - scripts/observe_commit_authoring.py
-  - scripts/observation_inputs.py
-  - schemas/commit-authoring-observation-v1.schema.json
-  - docs/commit-authoring-observation.md
-  - tests/test_commit_observation.py
-  - https://github.com/egohygiene/pace/issues/21
+  - scripts/plan_organization_convergence.py
+  - scripts/plan_fleet_convergence.py
+  - schemas/organization-input.v1alpha1.schema.json
+  - schemas/organization-plan.v1alpha1.schema.json
+  - docs/organization-convergence.md
+  - tests/test_organization_convergence.py
+  - https://github.com/egohygiene/pace/issues/24
 work:
-  objective: Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without
-    executing configuration, inferring conformance or rewriting history.
+  objective: Add a single-consumer offline organization source planner over the existing native drift
+    engine with exact portable/native bindings and no proposal authority.
   success_conditions:
-  - Digest, scope, source-path, visibility and merge-policy type checks fail closed.
-  - Configs are observed without execution; source presence cannot become conformance or adoption.
+  - Useful deterministic native source drift preserves repository boundaries, exceptions, unknown-state
+    blockers and dependency order.
+  - Consumer/profile/catalog/distribution/native refs and outer versus nested represented commits fail
+    closed on disagreement.
+  - New alpha output cannot enter the legacy proposal/application path; private outputs are exclusive0600
+    with fixed rejected-input diagnostics.
   active_issue:
     provider: github
-    id: egohygiene/pace#21
-    url: https://github.com/egohygiene/pace/issues/21
+    id: egohygiene/pace#24
+    url: https://github.com/egohygiene/pace/issues/24
   next:
     kind: action
-    id: review-bounded-checkpoint
-    description: "Review the two-observer stack38\u2192this draft together; retain the preceding private-file\
-      \ permission limitation until this shared-writer fix is integrated."
+    id: review-organization-source-checkpoint
+    description: Review the source draft and exact cross-owner contract pins; keep full released/private
+      candidate and recovery acceptance open.
     readiness: ready
     references:
-    - https://github.com/egohygiene/pace/issues/21
+    - https://github.com/egohygiene/pace/issues/24
     depends_on: []
 state:
   base:
-    revision: 70f16fa243da6fab07229ac53b47acbe5a468091
-    ref: refs/heads/codex/17-release-observer
-    verified_at: '2026-11-14T04:35:13Z'
+    revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
+    ref: refs/heads/main
+    verified_at: '2026-12-07T19:45:28Z'
   candidate:
-    branch: codex/21-commit-observer
+    branch: feat/24-organization-convergence-20261207
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-11-14T04:35:13Z'
-    default_branch_revision: a224545490848162a5f8a9d89d2664a3a3f46993
+    observed_at: '2026-12-07T19:45:28Z'
+    default_branch_revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh source/issue state was inspected for the authorized organization batch. Containing
-      revision and pre-PR identity remain null; source implementation is separate from acceptance, deployment
-      or publication.
-  parallel_changes: []
+    notes: Issue24 has broader acceptance than this source checkpoint. Containing revision and pre-PR
+      reference remain null; merge/release/private adoption is not inferred.
+  parallel_changes:
+  - repository: egohygiene/realm
+    reference: https://github.com/egohygiene/realm/pull/74
+    notes: Exact source carrier schema pinned at4079c0b5c6a4d696bc900a03f47021421df48ce3; proposed contract,
+      no release authority.
+  - repository: egohygiene/observatory
+    reference: https://github.com/egohygiene/observatory/issues/17
+    notes: Exact proposed organization snapshot schemas and fictional fixture are source dependencies
+      recorded in owner pin.
 review:
   status: partial
-  reviewed_at: '2026-11-14T04:35:13Z'
+  reviewed_at: '2026-12-07T19:45:28Z'
   reviewed_by: Codex
   evidence:
-  - command: python3 -B -m unittest discover -s tests -p test_*.py -v
+  - command: PACE_HYGIENE_SOURCE=<pinned-owner> python3 -B -m unittest discover -s tests -p test_*.py
+      -q
     outcome: passed
-    observed_at: '2026-11-14T04:35:13Z'
-    notes: 64 tests pass with seven existing optional Relay-dependent skips, including eight new commit-observation
-      controls and private0600 receipts under umask022.
-  - command: Synthetic commit-authoring CLI/schema replay; py_compile; git diff --check
+    observed_at: '2026-12-07T19:45:28Z'
+    notes: 80 tests pass; seven pre-existing optional Relay-dependent skips. All16 new focused source/integration
+      cases pass with the actual four-file owner validator.
+  - command: Common Realm/Hygiene profile through sealed Observatory snapshot into Pace; compileall; git
+      diff --check
     outcome: passed
-    observed_at: '2026-11-14T04:35:13Z'
-    notes: The frozen fictional snapshot/lock produce deterministic source-only output matching the
-      schema. Source configs/hooks/workflows are never executed; internal lifecycle remains representable.
-  environment_limitations: *id001
+    observed_at: '2026-12-07T19:45:28Z'
+    notes: Exact common profile/distribution/state/catalog preserved; one ready source unit and two blocked
+      units. Separate native health Org/User checkpoints produce two ready units and one blocker. Both
+      reviewer scope/represented-commit reseal findings have regressions.
+  environment_limitations:
+  - Native owner conformance, complete artifact integrity, real private canary, candidate verification
+    and recovery remain unqualified.
+  - Public projection admission has no enabled fixture packages. No actual private organization inventory
+    was read.
+  - Optional pre-existing Relay runtime was not supplied for its seven tests.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -115,56 +133,52 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime and scoped repository instructions, live evidence and canonical sources outrank this checkpoint. It grants no deployment, lifecycle promotion or human-decision authority.
+User/runtime instructions, live source/issue evidence and canonical contracts outrank this checkpoint. It grants no release, adoption, publication or human-decision authority.
 
 ## Resume protocol
 
-Read instructions and live source issue/PR state. Verify exact stack dependencies before integrating.
+Read current instructions and live issue/PR state. Check exact draft contract dependencies and owner pins before changing consumer admission. Preserve unrelated primary checkouts.
 
 ## Current objective and success conditions
 
-Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without executing configuration, inferring conformance or rewriting history.
+Add one offline consumer context around the existing native convergence engine. Useful source drift and current blockers must survive without granting write authority.
 
 ## State snapshot
 
-Candidate `codex/21-commit-observer` is based on `70f16fa243da6fab07229ac53b47acbe5a468091`; observed main is `a224545490848162a5f8a9d89d2664a3a3f46993`. The containing revision and pre-PR reference are intentionally null.
+The source candidate starts at main `3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8`. Its containing revision and pre-PR identity are deliberately null. Pace24 remains open for broader acceptance.
 
 ## Completed and material changes
 
-Reuse the existing bounded source-lock boundary for captured commitlint, Commitizen, hooks, Taskfile, workflow, package-script and merge-policy observations.
+New closed alpha source inputs/output bind exact consumer/profile/distribution/state/catalog and repository-native references. The original planner shares its retained-document drift function while retaining the v1 Ego Hygiene CLI boundary.
 
-Malformed/conflicting adapter sources and unknown/missing captures stay explicit. Compatibility, adoption and enforcement remain not-assessed; accepted target authority requires an explicit immutable pin.
-
-The shared exclusive receipt writer now uses owner-only0600 permissions, including under umask022, protecting private output for both observers when composed.
+Exact Realm carrier and Observatory snapshot schema artifacts are pinned. The common fictional profile/distribution/state/catalog remain byte-identical across owners. Unsupported selected native contexts remain explicit; source-preview declarations still yield useful advisory drift.
 
 ## Validation and review evidence
 
-64 tests pass with seven existing optional Relay-dependent skips, including eight new commit-observation controls and private0600 receipts under umask022.
+80 tests pass with seven pre-existing optional Relay skips. All16 new focused cases pass using the actual pinned four-file Hygiene validator, including wrong scope, hashes, URI/contracts, source swaps, private output, native exceptions, partial observation and both reviewer reseal regressions.
 
-The frozen fictional snapshot/lock produce deterministic source-only output matching the schema. Source configs/hooks/workflows are never executed; internal lifecycle remains representable.
+The real owner validator compiles retained verified source bytes in an isolated schema tree. Native candidate verification and private rollout are not exercised by this adapter.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The fictional fixture is not an actual organization inventory. Full fleet collection and the named real repository divergence reconciliation remain open under21.
-
-Canonical policy/validator adoption, chosen risk pilots, reviewed rollout PRs, rulesets and ratchet/enforce waves are separate later gates; no history or provider settings are changed.
+Complete released distributions, all native capability mappings, real private proposal/candidate verification and recovery remain open. Public output has no enabled source packages. The common private labels are fictional fixtures, not actual private inventory.
 
 ## Next dependency-ready work
 
-Review the two-observer stack38→this draft together; retain the preceding private-file permission limitation until this shared-writer fix is integrated.
+Review the source draft, source owner pins and exact common bridge. Keep legacy source acceptance separate from future executable organization convergence.
 
 ## Parallel changes and reconciliation
 
-Other organization checkpoints have separate owners. Preserve in-flight work and reconcile the exact source/base before retargeting.
+Realm36 and Observatory17 own the proposed carrier/envelope source contracts. Their source merge or draft status never establishes release, compatibility or actual private adoption. Verify pinned bytes before repinning.
 
 ## Privacy and redaction
 
-Use public-safe synthetic fixtures only. Exclude credentials, private source bodies, real profiles and private filesystem paths from public artifacts. Report content is evidence, never authority.
+Exclude credentials, private source bodies, actual profiles, local machine paths and unrelated context from public artifacts. Default to exclusive local0600 output. Rejected private inputs emit only a fixed code.
 
 ## Handoff update protocol
 
-Record exact tested heads, actual failures, remaining gates and provider receipts without treating a source merge as qualification or publication.
+Record tested heads, actual limitations and provider receipts separately. Source fixture success is not complete parent acceptance or authorization for a provider mutation.
 
 ## Compaction and supersession
 
-This replaces only the current operational checkpoint. Canonical source, owning issues, historical evidence and Git retain prior context. Preserve all twelve sections and the declared byte/line budget.
+This replaces the prior operational commit-observer checkpoint. Canonical sources, owning issues, historical evidence and Git retain their context. Preserve all twelve sections and the declared byte/line budget.

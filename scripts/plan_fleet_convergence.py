@@ -28,7 +28,7 @@ SCRIPT_DIRECTORY = Path(__file__).resolve().parent
 if str(SCRIPT_DIRECTORY) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIRECTORY))
 
-from validate_lock import load_lock, validate_lock
+from validate_lock import validate_lock
 
 MANIFEST_SCHEMA = "egohygiene.pace.fleet-convergence-manifest/v1"
 PLAN_SCHEMA = "egohygiene.pace.fleet-convergence-plan/v1"
@@ -173,7 +173,9 @@ def _resolve_input(directory: Path, value: object, location: str) -> Path:
     return resolved
 
 
-def _validate_fleet_manifest(document: object) -> list[dict[str, Any]]:
+def _validate_fleet_manifest(
+    document: object, *, organization: str = "egohygiene"
+) -> list[dict[str, Any]]:
     root = _require_keys(
         document,
         {"$schema", "schema", "organization", "policy", "repositories"},
@@ -181,8 +183,8 @@ def _validate_fleet_manifest(document: object) -> list[dict[str, Any]]:
     )
     if root["schema"] != MANIFEST_SCHEMA:
         raise ContractError(f"fleet manifest.schema must be {MANIFEST_SCHEMA}")
-    if root["organization"] != "egohygiene":
-        raise ContractError("fleet manifest.organization must be egohygiene")
+    if root["organization"] != organization:
+        raise ContractError("fleet manifest.organization does not match selected scope")
     if root["policy"] != MANIFEST_POLICY:
         raise ContractError(
             "fleet manifest.policy does not preserve the review boundary"
@@ -269,13 +271,15 @@ def _topological_repositories(records: Sequence[Mapping[str, Any]]) -> list[str]
     return ordered
 
 
-def _catalog_records(catalog: object) -> dict[str, Mapping[str, Any]]:
+def _catalog_records(
+    catalog: object, *, organization: str = "egohygiene"
+) -> dict[str, Mapping[str, Any]]:
     if not isinstance(catalog, dict):
         raise ContractError("catalog must be an object")
     if catalog.get("schema_version") != CATALOG_SCHEMA_VERSION:
         raise ContractError("catalog schema_version is unsupported")
-    if catalog.get("organization") != "egohygiene":
-        raise ContractError("catalog organization must be egohygiene")
+    if catalog.get("organization") != organization:
+        raise ContractError("catalog organization does not match selected scope")
     repositories = catalog.get("repositories")
     if not isinstance(repositories, list) or not repositories:
         raise ContractError("catalog.repositories must be a non-empty array")
@@ -296,7 +300,7 @@ def _catalog_records(catalog: object) -> dict[str, Mapping[str, Any]]:
 
 
 def _observation_records(
-    observation: object, catalog_path: Path
+    observation: object, catalog_path: Path | str, *, organization: str = "egohygiene"
 ) -> tuple[Mapping[str, Any], dict[str, Mapping[str, Any]]]:
     if not isinstance(observation, dict):
         raise ContractError("Observatory snapshot must be an object")
@@ -306,8 +310,8 @@ def _observation_records(
         raise ContractError(
             f"Observatory contract must be pinned to {OBSERVATORY_VERSION}"
         )
-    if observation.get("organization") != "egohygiene":
-        raise ContractError("Observatory organization must be egohygiene")
+    if observation.get("organization") != organization:
+        raise ContractError("Observatory organization does not match selected scope")
     snapshot_id = observation.get("snapshot_id")
     if not isinstance(snapshot_id, str) or not re.fullmatch(
         r"organization-health:sha256:[0-9a-f]{64}", snapshot_id
@@ -317,7 +321,8 @@ def _observation_records(
     sources = observation.get("sources")
     if not isinstance(sources, dict) or not isinstance(sources.get("catalog"), dict):
         raise ContractError("Observatory catalog provenance is missing")
-    if sources["catalog"].get("sha256") != file_digest(catalog_path):
+    catalog_sha256 = file_digest(catalog_path) if isinstance(catalog_path, Path) else catalog_path
+    if sources["catalog"].get("sha256") != catalog_sha256:
         raise ContractError(
             "Observatory snapshot does not represent the supplied catalog bytes"
         )
@@ -503,17 +508,32 @@ def _generated_targets(changes: Sequence[Mapping[str, Any]]) -> set[str]:
 def build_plan(
     manifest_path: Path, catalog_path: Path, observation_path: Path
 ) -> dict[str, Any]:
-    manifest = load_json(manifest_path)
-    fleet_records = _validate_fleet_manifest(manifest)
-    catalog = load_json(catalog_path)
-    catalog_records = _catalog_records(catalog)
+    directory = manifest_path.resolve().parent
+    def input_loader(value):
+        return load_json(_resolve_input(directory, value, "native input"))
+    return _build_plan_from_documents(
+        load_json(manifest_path), load_json(catalog_path), load_json(observation_path),
+        catalog_sha256=file_digest(catalog_path), input_loader=input_loader,
+    )
+
+
+def _build_plan_from_documents(
+    manifest, catalog, observation, *, catalog_sha256, input_loader,
+    organization="egohygiene",
+):
+    """Shared native drift engine; admission and filesystem reads belong to callers.
+
+    The portable source adapter changes the resulting schema before export, so
+    its advisory results cannot be submitted to the legacy proposal interface.
+    """
+    fleet_records = _validate_fleet_manifest(manifest, organization=organization)
+    catalog_records = _catalog_records(catalog, organization=organization)
     observation, observation_records = _observation_records(
-        load_json(observation_path), catalog_path
+        observation, catalog_sha256, organization=organization
     )
     if set(catalog_records) != set(observation_records):
         raise ContractError("Observatory and Hygiene repository membership differ")
 
-    manifest_directory = manifest_path.resolve().parent
     records_by_name = {item["repository"]: item for item in fleet_records}
     order = _topological_repositories(fleet_records)
     units_by_repository: dict[str, dict[str, Any]] = {}
@@ -522,30 +542,9 @@ def build_plan(
         configured = records_by_name[repository]
         if repository not in catalog_records:
             raise ContractError(f"{repository} is absent from the Hygiene catalog")
-        foundation_path = _resolve_input(
-            manifest_directory,
-            configured["foundation_manifest"],
-            f"{repository}.foundation_manifest",
-        )
-        desired_path = _resolve_input(
-            manifest_directory, configured["desired_lock"], f"{repository}.desired_lock"
-        )
-        current_path = None
-        if configured["current_lock"] is not None:
-            current_path = _resolve_input(
-                manifest_directory,
-                configured["current_lock"],
-                f"{repository}.current_lock",
-            )
-        holon_path = None
-        if configured["holon_plan"] is not None:
-            holon_path = _resolve_input(
-                manifest_directory, configured["holon_plan"], f"{repository}.holon_plan"
-            )
-
-        foundation = load_json(foundation_path)
+        foundation = input_loader(configured["foundation_manifest"])
         _validate_foundation_manifest(foundation, repository)
-        desired = load_lock(desired_path)
+        desired = input_loader(configured["desired_lock"])
         if desired.get("repository") != repository:
             raise ContractError(f"{repository} desired lock identity does not match")
         desired_errors = _lock_errors(desired, observation) + _ownership_errors(
@@ -563,8 +562,8 @@ def build_plan(
             "locks": [],
         }
         current_errors: list[str] = []
-        if current_path is not None:
-            current = load_lock(current_path)
+        if configured["current_lock"] is not None:
+            current = input_loader(configured["current_lock"])
             if current.get("repository") != repository:
                 raise ContractError(
                     f"{repository} current lock identity does not match"
@@ -602,8 +601,8 @@ def build_plan(
 
         holon_plan = None
         holon_operations: list[dict[str, Any]] = []
-        if holon_path is not None:
-            holon_plan = load_json(holon_path)
+        if configured["holon_plan"] is not None:
+            holon_plan = input_loader(configured["holon_plan"])
             holon_operations, holon_errors = _holon_operations(holon_plan, repository)
             blockers.extend(holon_errors)
         generated = _generated_targets(changes)
@@ -684,7 +683,7 @@ def build_plan(
                 "holon_plan_sha256": digest(holon_plan) if holon_plan else None,
             },
             "foundation_manifest": foundation,
-            "current_lock_present": current_path is not None,
+            "current_lock_present": configured["current_lock"] is not None,
             "current_lock": current,
             "desired_lock": desired,
             "holon_plan": holon_plan,
@@ -703,7 +702,7 @@ def build_plan(
         "schema": PLAN_SCHEMA,
         "sources": {
             "fleet_manifest_sha256": digest(manifest),
-            "catalog_sha256": file_digest(catalog_path),
+            "catalog_sha256": catalog_sha256,
             "observatory_snapshot_id": observation["snapshot_id"],
             "observatory_snapshot_sha256": digest(observation),
             "observatory_as_of": observation["as_of"],

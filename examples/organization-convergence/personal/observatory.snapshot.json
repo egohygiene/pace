@@ -1,0 +1,335 @@
+{
+  "as_of": "2026-12-07T00:00:00Z",
+  "contract_version": "1.0.0-alpha.1",
+  "generator": {
+    "name": "egohygiene/observatory:organization-health",
+    "version": "0.1.0"
+  },
+  "organization": "example-person",
+  "repositories": [
+    {
+      "assessment": {
+        "conformance": {
+          "check_ids": [
+            "egohygiene/pace:lock-state"
+          ],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 1,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "all applicable required checks passed with current evidence",
+          "rule": "required checks only; no numeric score",
+          "status": "conformant"
+        },
+        "maturity": {
+          "check_ids": [],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 0,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "no required evidence assesses this dimension",
+          "rule": "required checks only; no numeric score",
+          "status": "unknown"
+        }
+      },
+      "declared": {
+        "lifecycle": "active",
+        "maturity": "fixture",
+        "source": "Hygiene repository catalog"
+      },
+      "evidence": {
+        "check_count": 1,
+        "checks": [
+          {
+            "assesses": [
+              "conformance"
+            ],
+            "contract": {
+              "id": "egohygiene.pace.lock/v1",
+              "url": "https://github.com/egohygiene/pace/blob/99d479445406/schemas/pace-lock-v1.schema.json",
+              "version": "1"
+            },
+            "domain": "dependencies",
+            "evidence": [
+              "https://example.invalid/evidence/example-tool/pace-lock.json"
+            ],
+            "freshness": "current",
+            "id": "lock-state",
+            "key": "egohygiene/pace:lock-state",
+            "observation": {
+              "observed_at": "2026-12-07T00:00:00Z",
+              "producer": {
+                "name": "egohygiene/pace",
+                "url": "https://github.com/egohygiene/pace",
+                "version": "0.1.0"
+              },
+              "represented_commit": "ffffffffffffffffffffffffffffffffffffffff",
+              "source": {
+                "kind": "pace-lock-validation",
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "url": "https://example.invalid/evidence/example-tool/pace-lock.json"
+              },
+              "valid_until": "2026-12-14T00:00:00Z"
+            },
+            "reported_status": "pass",
+            "severity": "required",
+            "status": "pass",
+            "title": "Pace lock state"
+          }
+        ],
+        "earliest_observed_at": "2026-12-07T00:00:00Z",
+        "freshness": "current",
+        "latest_observed_at": "2026-12-07T00:00:00Z",
+        "producers": [
+          "egohygiene/pace"
+        ],
+        "record_count": 1,
+        "represented_commits": [
+          "ffffffffffffffffffffffffffffffffffffffff"
+        ]
+      },
+      "repository": {
+        "full_name": "example-person/private",
+        "name": "private",
+        "plane": "developer-runtime",
+        "url": "https://github.com/example-person/private",
+        "visibility": "private"
+      }
+    },
+    {
+      "assessment": {
+        "conformance": {
+          "check_ids": [
+            "egohygiene/pace:lock-state"
+          ],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 1,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "all applicable required checks passed with current evidence",
+          "rule": "required checks only; no numeric score",
+          "status": "conformant"
+        },
+        "maturity": {
+          "check_ids": [],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 0,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "no required evidence assesses this dimension",
+          "rule": "required checks only; no numeric score",
+          "status": "unknown"
+        }
+      },
+      "declared": {
+        "lifecycle": "active",
+        "maturity": "fixture",
+        "source": "Hygiene repository catalog"
+      },
+      "evidence": {
+        "check_count": 1,
+        "checks": [
+          {
+            "assesses": [
+              "conformance"
+            ],
+            "contract": {
+              "id": "egohygiene.pace.lock/v1",
+              "url": "https://github.com/egohygiene/pace/blob/99d479445406/schemas/pace-lock-v1.schema.json",
+              "version": "1"
+            },
+            "domain": "dependencies",
+            "evidence": [
+              "https://example.invalid/evidence/example-tool/pace-lock.json"
+            ],
+            "freshness": "current",
+            "id": "lock-state",
+            "key": "egohygiene/pace:lock-state",
+            "observation": {
+              "observed_at": "2026-12-07T00:00:00Z",
+              "producer": {
+                "name": "egohygiene/pace",
+                "url": "https://github.com/egohygiene/pace",
+                "version": "0.1.0"
+              },
+              "represented_commit": "ffffffffffffffffffffffffffffffffffffffff",
+              "source": {
+                "kind": "pace-lock-validation",
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "url": "https://example.invalid/evidence/example-tool/pace-lock.json"
+              },
+              "valid_until": "2026-12-14T00:00:00Z"
+            },
+            "reported_status": "pass",
+            "severity": "required",
+            "status": "pass",
+            "title": "Pace lock state"
+          }
+        ],
+        "earliest_observed_at": "2026-12-07T00:00:00Z",
+        "freshness": "current",
+        "latest_observed_at": "2026-12-07T00:00:00Z",
+        "producers": [
+          "egohygiene/pace"
+        ],
+        "record_count": 1,
+        "represented_commits": [
+          "ffffffffffffffffffffffffffffffffffffffff"
+        ]
+      },
+      "repository": {
+        "full_name": "example-person/shared",
+        "name": "shared",
+        "plane": "developer-runtime",
+        "url": "https://github.com/example-person/shared",
+        "visibility": "public"
+      }
+    },
+    {
+      "assessment": {
+        "conformance": {
+          "check_ids": [
+            "egohygiene/pace:lock-state"
+          ],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 1,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "all applicable required checks passed with current evidence",
+          "rule": "required checks only; no numeric score",
+          "status": "conformant"
+        },
+        "maturity": {
+          "check_ids": [],
+          "counts": {
+            "blocked": 0,
+            "fail": 0,
+            "not_applicable": 0,
+            "partial": 0,
+            "pass": 0,
+            "stale": 0,
+            "unknown": 0
+          },
+          "reason": "no required evidence assesses this dimension",
+          "rule": "required checks only; no numeric score",
+          "status": "unknown"
+        }
+      },
+      "declared": {
+        "lifecycle": "active",
+        "maturity": "fixture",
+        "source": "Hygiene repository catalog"
+      },
+      "evidence": {
+        "check_count": 1,
+        "checks": [
+          {
+            "assesses": [
+              "conformance"
+            ],
+            "contract": {
+              "id": "egohygiene.pace.lock/v1",
+              "url": "https://github.com/egohygiene/pace/blob/99d479445406/schemas/pace-lock-v1.schema.json",
+              "version": "1"
+            },
+            "domain": "dependencies",
+            "evidence": [
+              "https://example.invalid/evidence/example-tool/pace-lock.json"
+            ],
+            "freshness": "current",
+            "id": "lock-state",
+            "key": "egohygiene/pace:lock-state",
+            "observation": {
+              "observed_at": "2026-12-07T00:00:00Z",
+              "producer": {
+                "name": "egohygiene/pace",
+                "url": "https://github.com/egohygiene/pace",
+                "version": "0.1.0"
+              },
+              "represented_commit": "ffffffffffffffffffffffffffffffffffffffff",
+              "source": {
+                "kind": "pace-lock-validation",
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "url": "https://example.invalid/evidence/example-tool/pace-lock.json"
+              },
+              "valid_until": "2026-12-14T00:00:00Z"
+            },
+            "reported_status": "pass",
+            "severity": "required",
+            "status": "pass",
+            "title": "Pace lock state"
+          }
+        ],
+        "earliest_observed_at": "2026-12-07T00:00:00Z",
+        "freshness": "unknown",
+        "latest_observed_at": "2026-12-07T00:00:00Z",
+        "producers": [
+          "egohygiene/pace"
+        ],
+        "record_count": 1,
+        "represented_commits": []
+      },
+      "repository": {
+        "full_name": "example-person/unavailable",
+        "name": "unavailable",
+        "plane": "developer-runtime",
+        "url": "https://github.com/example-person/unavailable",
+        "visibility": "private"
+      }
+    }
+  ],
+  "schema": "egohygiene.observatory.organization-health/v1",
+  "snapshot_id": "organization-health:sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "sources": {
+    "catalog": {
+      "architecture_release": "architecture-v0.1.0",
+      "commit": "dddddddddddddddddddddddddddddddddddddddd",
+      "freshness": "unknown",
+      "freshness_reason": "the catalog contract does not declare a validity window",
+      "observed_at": "2026-09-02",
+      "schema_version": "1.0.0",
+      "sha256": "51684f27084f2d0f7c10f5fdbcc5dc3f804581c49a036e3bcfcc546aa4dde442",
+      "url": "https://example.invalid/hygiene/catalog/repositories.yaml"
+    },
+    "evidence_digests": [
+      "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    ],
+    "evidence_record_count": 1
+  },
+  "summary": {
+    "assessed_repository_count": 1,
+    "conformance": {
+      "conformant": 1
+    },
+    "maturity_evidence": {
+      "unknown": 1
+    },
+    "repository_count": 3,
+    "unknown_repository_count": 0
+  }
+}

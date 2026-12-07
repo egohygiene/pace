@@ -1,0 +1,77 @@
+{
+  "architecture_release": "architecture-v0.1.0",
+  "canonical_repository": "hygiene",
+  "observed_at": "2026-09-02",
+  "organization": "example-person",
+  "planes": [
+    {
+      "id": "developer-runtime",
+      "title": "Developer runtime"
+    }
+  ],
+  "proposed_repositories": [],
+  "repositories": [
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "production state"
+      ],
+      "full_name": "example-person/private",
+      "lifecycle": "active",
+      "maturity": "unknown",
+      "name": "private",
+      "outputs": [
+        "test evidence"
+      ],
+      "owns": [
+        "convergence fixture"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/example-person/private",
+      "visibility": "private"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "production state"
+      ],
+      "full_name": "example-person/shared",
+      "lifecycle": "active",
+      "maturity": "unknown",
+      "name": "shared",
+      "outputs": [
+        "test evidence"
+      ],
+      "owns": [
+        "convergence fixture"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/example-person/shared",
+      "visibility": "public"
+    },
+    {
+      "consumes": [],
+      "domains": [],
+      "excludes": [
+        "production state"
+      ],
+      "full_name": "example-person/unavailable",
+      "lifecycle": "active",
+      "maturity": "unknown",
+      "name": "unavailable",
+      "outputs": [
+        "test evidence"
+      ],
+      "owns": [
+        "convergence fixture"
+      ],
+      "plane": "developer-runtime",
+      "source_url": "https://github.com/example-person/unavailable",
+      "visibility": "private"
+    }
+  ],
+  "repository_count": 3,
+  "schema_version": "1.0.0"
+}
