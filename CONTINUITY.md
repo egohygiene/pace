@@ -83,14 +83,12 @@ state:
     notes: Issue24 has broader acceptance than this source checkpoint. Containing revision and pre-PR
       reference remain null; merge/release/private adoption is not inferred.
   parallel_changes:
-  - repository: egohygiene/realm
-    reference: https://github.com/egohygiene/realm/pull/74
-    notes: Exact source carrier schema pinned at4079c0b5c6a4d696bc900a03f47021421df48ce3; proposed contract,
-      no release authority.
-  - repository: egohygiene/observatory
-    reference: https://github.com/egohygiene/observatory/issues/17
-    notes: Exact proposed organization snapshot schemas and fictional fixture are source dependencies
-      recorded in owner pin.
+  - provider: github
+    id: egohygiene/realm#74
+    url: https://github.com/egohygiene/realm/pull/74
+  - provider: github
+    id: egohygiene/observatory#37
+    url: https://github.com/egohygiene/observatory/pull/37
 review:
   status: partial
   reviewed_at: '2026-12-07T19:45:28Z'
@@ -169,7 +167,7 @@ Review the source draft, source owner pins and exact common bridge. Keep legacy 
 
 ## Parallel changes and reconciliation
 
-Realm36 and Observatory17 own the proposed carrier/envelope source contracts. Their source merge or draft status never establishes release, compatibility or actual private adoption. Verify pinned bytes before repinning.
+Realm36 (PR74) and Observatory17 (PR37) own the proposed carrier/envelope source contracts. The exact Realm carrier schema is pinned at `4079c0b5c6a4d696bc900a03f47021421df48ce3`; both owner source pins are recorded in the contracts directory. Their source merge or draft status never establishes release, compatibility or actual private adoption. Verify pinned bytes before repinning.
 
 ## Privacy and redaction
 
