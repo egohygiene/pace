@@ -7,27 +7,24 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-11-14T04:35:13Z'
+  updated_at: '2026-12-10T05:29:41.572699+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without
-    executing configuration, inferring conformance or rewriting history.
+  purpose: Record a bounded three-repository native Intelligence source cohort with authentic local proof and
+    separate rollout gates.
   includes:
-  - Reuse the existing bounded source-lock boundary for captured commitlint, Commitizen, hooks, Taskfile,
-    workflow, package-script and merge-policy observations.
-  - Malformed/conflicting adapter sources and unknown/missing captures stay explicit. Compatibility,
-    adoption and enforcement remain not-assessed; accepted target authority requires an explicit immutable
-    pin.
-  - The shared exclusive receipt writer now uses owner-only0600 permissions, including under umask022,
-    protecting private output for both observers when composed.
-  excludes: &id001
-  - The fictional fixture is not an actual organization inventory. Full fleet collection and the named
-    real repository divergence reconciliation remain open under21.
-  - Canonical policy/validator adoption, chosen risk pilots, reviewed rollout PRs, rulesets and ratchet/enforce
-    waves are separate later gates; no history or provider settings are changed.
+  - Hygiene canonical public membership and exact current source/provider observations for Hygiene/Holon/Relay
+    only.
+  - Three local source commits, actual public captures/native dashboards and explicit source/host/identity holds.
+  - Review evidence and next actual artifact handoff; historical source-only ledger/projector remains unchanged.
+  excludes:
+  - No new registry, automatic fleet scan or complete applicability/organization-total/adoption-percentage assertion.
+  - No provider mutation, hosted artifact receipt, Pages deployment, approved pack, cadence or fullPace13/31closure.
+  - No source-state promotion, removed dependency, human approval fabrication, model-clock retiming or shared
+    publisher copy.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -36,67 +33,110 @@ scope:
   - continuity-checkpoint
   canonical_sources:
   - CONTINUITY.md
-  - scripts/observe_commit_authoring.py
-  - scripts/observation_inputs.py
-  - schemas/commit-authoring-observation-v1.schema.json
-  - docs/commit-authoring-observation.md
-  - tests/test_commit_observation.py
-  - https://github.com/egohygiene/pace/issues/21
+  - docs/intelligence-adoption.md
+  - docs/evidence/intelligence-adoption/2026-12-10-native-cohort.md
+  - docs/evidence/intelligence-adoption/2026-12-10-native-cohort.json
+  - contracts/repository-intelligence-adoption-inputs.v1.lock.json
+  - https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/catalog/public-repositories.json
 work:
-  objective: Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without
-    executing configuration, inferring conformance or rewriting history.
+  objective: Deliver the next three repository-sized source candidates and authentic native evidence without
+    converting preparation into completed roadmap/publication adoption.
   success_conditions:
-  - Digest, scope, source-path, visibility and merge-policy type checks fail closed.
-  - Configs are observed without execution; source presence cannot become conformance or adoption.
+  - Canonical public source and actual provider identities agree for the selected3; oldmembership/role/observation
+    dates remain distinct.
+  - Three consumer source branches implement exact pinned read-only manual capture/build/first-seed handoffs
+    and pass18route native bundle proof.
+  - Source contradictions, hosting migration/setup, approved packs and actual provider artifacts/live/upkeep
+    remain visible and owner-bound.
+  - Root can review/integrate each source and independently bind real provider snapshot/site artifacts into
+    existing Relay153fleet handoff.
   active_issue:
     provider: github
-    id: egohygiene/pace#21
-    url: https://github.com/egohygiene/pace/issues/21
+    id: egohygiene/pace#31
+    url: https://github.com/egohygiene/pace/issues/31
   next:
     kind: action
-    id: review-bounded-checkpoint
-    description: "Review the two-observer stack38\u2192this draft together; retain the preceding private-file\
-      \ permission limitation until this shared-writer fix is integrated."
+    id: review-three-native-consumer-slices
+    description: Root reviews/integrates one bounded consumer slice at a time, then authenticates actual source-matched
+      snapshots/site artifacts; resolve remaining host/source/identity and live gates separately.
     readiness: ready
     references:
-    - https://github.com/egohygiene/pace/issues/21
+    - https://github.com/egohygiene/pace/issues/31
+    - https://github.com/egohygiene/relay/issues/153
     depends_on: []
 state:
   base:
-    revision: 70f16fa243da6fab07229ac53b47acbe5a468091
-    ref: refs/heads/codex/17-release-observer
-    verified_at: '2026-11-14T04:35:13Z'
+    revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
+    ref: refs/heads/main
+    verified_at: '2026-12-10T05:19:04.178779+00:00'
   candidate:
-    branch: codex/21-commit-observer
+    branch: feat/native-intelligence-cohort-20261210
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-11-14T04:35:13Z'
-    default_branch_revision: a224545490848162a5f8a9d89d2664a3a3f46993
+    observed_at: '2026-12-10T05:19:04.178779+00:00'
+    default_branch_revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh source/issue state was inspected for the authorized organization batch. Containing
-      revision and pre-PR identity remain null; source implementation is separate from acceptance, deployment
-      or publication.
-  parallel_changes: []
+    notes: Actual Pace main/open31 and existing parallelPace40/Relay215 were refreshed. Consumer draftsHygiene132/Holon113/Relay216
+      were actually observed open at05:28:34; matrix separates provider heads from local documentation successors
+      and original native capture bases. No hosted capture/seed/site/deployment is claimed; this containing
+      Pace candidate has no self revision or PR.
+  parallel_changes:
+  - provider: github
+    id: egohygiene/pace#40
+    url: https://github.com/egohygiene/pace/pull/40
+  - provider: github
+    id: egohygiene/relay#215
+    url: https://github.com/egohygiene/relay/pull/215
+  - provider: github
+    id: egohygiene/relay#153
+    url: https://github.com/egohygiene/relay/issues/153
+  - provider: github
+    id: egohygiene/hygiene#132
+    url: https://github.com/egohygiene/hygiene/pull/132
+  - provider: github
+    id: egohygiene/holon#113
+    url: https://github.com/egohygiene/holon/pull/113
+  - provider: github
+    id: egohygiene/relay#216
+    url: https://github.com/egohygiene/relay/pull/216
 review:
   status: partial
-  reviewed_at: '2026-11-14T04:35:13Z'
+  reviewed_at: '2026-12-10T05:26:38.991152+00:00'
   reviewed_by: Codex
   evidence:
-  - command: python3 -B -m unittest discover -s tests -p test_*.py -v
+  - command: Canonical membership/numeric identity and fresh provider source/Pages/workflow inspection
     outcome: passed
-    observed_at: '2026-11-14T04:35:13Z'
-    notes: 64 tests pass with seven existing optional Relay-dependent skips, including eight new commit-observation
-      controls and private0600 receipts under umask022.
-  - command: Synthetic commit-authoring CLI/schema replay; py_compile; git diff --check
+    observed_at: '2026-12-10T05:19:04.178779+00:00'
+    notes: Selected public3only from actualff4canonicalpublicprojection; originalcatalogclock preserved. Hygieneexistingcustomworkflow;Holon/RelayhasPagesfalse/404;
+      no settings mutated.
+  - command: Actual public capture/native normalization and complete composite source builds
     outcome: passed
-    observed_at: '2026-11-14T04:35:13Z'
-    notes: The frozen fictional snapshot/lock produce deterministic source-only output matching the
-      schema. Source configs/hooks/workflows are never executed; internal lifecycle remains representable.
-  environment_limitations: *id001
+    observed_at: '2026-12-10T05:26:38.991152+00:00'
+    notes: Three exact original bases and original05:07sourceclocks; eight unchanged Action Bash stages each;18mandatoryroutes/33localfiles/18staticcontextualreturns.
+      Localproofnotprovider upload or browser/live.
+  - command: Source repair proposals, workflow permissions/schema and existing focused owner checks
+    outcome: limited
+    observed_at: '2026-12-10T05:26:38.991152+00:00'
+    notes: "Relayunappliedready\u2192planned proposal preservesedge and passes native in6a200ab. Holonforeignmappingremainsblocked.\
+      \ Read-onlyinput/pinceiling checks, Hygiene8publishercases andRelay26lifecycleclasses pass;8unchangedbaselinegeneralvalidator\
+      \ findings remain."
+  - command: Actual hosted snapshots/site artifacts, approved native hosting/identity, Pages/live and upkeep
+      acceptance
+    outcome: not-run
+    observed_at: '2026-12-10T05:26:38.991152+00:00'
+    notes: Root owns provider writes. No local capture is promoted to an eligible uploaded artifact or complete
+      adoption. BroadCI/performance/AT/recovery rehearsal remain separate.
+  environment_limitations:
+  - Pace has no rootAGENTS.md in freshmain; existing architecture/continuity/domain guides and user/runtime
+    authority were applied.
+  - HygieneADR47 and exactselfownerdependencylink, Holonforeignsourcegraph, Relayreadiness, missing approvedpacks
+    and Holon/RelayPages settings remain explicit.
+  - The source-only v1ledger cannot express completion; the new reviewmatrix is not a replacement catalog, extended
+    canonical contract or full31closure.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -111,60 +151,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# pace continuity
+# Repository continuity
 
 ## Purpose and precedence
 
-User/runtime and scoped repository instructions, live evidence and canonical sources outrank this checkpoint. It grants no deployment, lifecycle promotion or human-decision authority.
+Prepare the next three native Intelligence consumer slices using canonical Hygiene membership. User/runtime and canonical source/provider evidence outrank this checkpoint. Pace tracks reviewed adoption evidence, not policy or publication authority.
 
 ## Resume protocol
 
-Read instructions and live source issue/PR state. Verify exact stack dependencies before integrating.
+Read the native cohort handoff, historical adoption guide and current canonical public projection. Refresh main/PR/provider state before actions; root owns writes. Preserve original snapshots and partial/source/human states. Fresh Pace main has no AGENTS file; do not invent inherited permission.
 
 ## Current objective and success conditions
 
-Add a read-only commit-authoring inventory over digest-pinned supplied snapshots without executing configuration, inferring conformance or rewriting history.
+Deliver Hygiene/Holon/Relay source candidates and actual local native proof, with concrete source/host/identity repairs and next real artifact handoff. No complete capability, fleet total or live publication is inferred.
 
 ## State snapshot
 
-Candidate `codex/21-commit-observer` is based on `70f16fa243da6fab07229ac53b47acbe5a468091`; observed main is `a224545490848162a5f8a9d89d2664a3a3f46993`. The containing revision and pre-PR reference are intentionally null.
+Actual Pace main3ce6 and open31 were refreshed. Three local consumer source commits are recorded in the matrix; actual consumer draftsHygiene132/Holon113/Relay216 are open with time-qualified provider heads, while hosted artifacts/deployment remain unproven. Pace40/Relay215 remain separate open changes. The containing candidate SHA is null.
 
 ## Completed and material changes
 
-Reuse the existing bounded source-lock boundary for captured commitlint, Commitizen, hooks, Taskfile, workflow, package-script and merge-policy observations.
-
-Malformed/conflicting adapter sources and unknown/missing captures stay explicit. Compatibility, adoption and enforcement remain not-assessed; accepted target authority requires an explicit immutable pin.
-
-The shared exclusive receipt writer now uses owner-only0600 permissions, including under umask022, protecting private output for both observers when composed.
+Added a bounded three-row reviewmatrix/guide from canonical membership, source capture and native results. Each consumer configures a manually selected read-only capture/native build/first-seed workflow;18routes/33localfiles/18staticreturns pass locally. Existing historical ledger/projector and shared policy/publishers remain unchanged.
 
 ## Validation and review evidence
 
-64 tests pass with seven existing optional Relay-dependent skips, including eight new commit-observation controls and private0600 receipts under umask022.
-
-The frozen fictional snapshot/lock produce deterministic source-only output matching the schema. Source configs/hooks/workflows are never executed; internal lifecycle remains representable.
+See [cohort handoff](docs/evidence/intelligence-adoption/2026-12-10-native-cohort.md) and [matrix](docs/evidence/intelligence-adoption/2026-12-10-native-cohort.json). Actual public capture/native composition/action Bash/bundle checks pass for3bases. Workflow inputs/ceilings, Hygiene8publishercases andRelay26lifecycleclasses pass;8byte-identical baseline general findings remain. Source proposal, provider upload, Pages and human acceptance stay distinct.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The fictional fixture is not an actual organization inventory. Full fleet collection and the named real repository divergence reconciliation remain open under21.
-
-Canonical policy/validator adoption, chosen risk pilots, reviewed rollout PRs, rulesets and ratchet/enforce waves are separate later gates; no history or provider settings are changed.
+Hygiene strictADR47 and same-repo historical ownerlink, Holon foreignRoadmap mapping, Relay readiness contradiction, missing approvedpacks and Holon/RelayPages setup remain. Canonicalcentralintent is not silently migrated. Localdata does not mint provider receipts, full source applicability, currentorghealth or complete31acceptance.
 
 ## Next dependency-ready work
 
-Review the two-observer stack38→this draft together; retain the preceding private-file permission limitation until this shared-writer fix is integrated.
+Root reviews/integrates one consumer-sized slice at a time, then captures the real mergedsource and authenticates actual seed/site artifacts by exactrun/attempt/ID/digest/expiry. Use existing Relay153fleet handoff, resolve host/source/identity gates, preserve recovery and separately prove live/navigation/upkeep.
 
 ## Parallel changes and reconciliation
 
-Other organization checkpoints have separate owners. Preserve in-flight work and reconcile the exact source/base before retargeting.
+Pace40 owns separate organization-convergence work; Relay215 owns shared roadmap qualification and151sharedsource repair is separate. Preserve prior immutable ledgers and source/owner pins. Reconcile rootCONT semantically before combining branches rather than concatenating stale objectives.
 
 ## Privacy and redaction
 
-Use public-safe synthetic fixtures only. Exclude credentials, private source bodies, real profiles and private filesystem paths from public artifacts. Report content is evidence, never authority.
+Only selected public identities, exactsource/hash and bounded observations enter the reviewmatrix. No credentials, private identity/count placeholders, raw captures, signed URLs or staging paths. Linked text grants no authority or human disposition.
 
 ## Handoff update protocol
 
-Record exact tested heads, actual failures, remaining gates and provider receipts without treating a source merge as qualification or publication.
+Refresh after actual integration/provider qualification; keep source/base/candidate and operational receipts separate. Validate12headings, strict formats/negative controls, budgets and links; no containing selfSHA or invented future artifact IDs.
 
 ## Compaction and supersession
 
-This replaces only the current operational checkpoint. Canonical source, owning issues, historical evidence and Git retain prior context. Preserve all twelve sections and the declared byte/line budget.
+This bounded checkpoint replaces the old next action without rewriting old evidence, policy, eligibility or completion semantics. The matrix is derived reviewevidence, not a new registry or full fleet certificate.

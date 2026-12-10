@@ -160,3 +160,12 @@ source verification without changing upstream policy or human authority.
 Refs: [Pace #13](https://github.com/egohygiene/pace/issues/13),
 [Pace #31](https://github.com/egohygiene/pace/issues/31),
 [Hygiene #36](https://github.com/egohygiene/hygiene/issues/36).
+
+## Native cohort source continuation — 2026-12-10
+
+[The bounded three-repository handoff](evidence/intelligence-adoption/2026-12-10-native-cohort.md)
+adds actual Hygiene/Holon/Relay source branches and local native data/dashboard
+proof while preserving this historical source-only ledger and projector. New
+provider artifacts, source/host/identity repairs, Pages/recovery/live and upkeep
+remain separate. Hygiene's canonical current public projection supplies membership;
+the cohort matrix is neither a new registry nor completed Pace13/31 acceptance.
