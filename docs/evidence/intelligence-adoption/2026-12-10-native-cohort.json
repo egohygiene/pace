@@ -1,0 +1,376 @@
+{
+  "authority": {
+    "adoption_evidence": "egohygiene/pace",
+    "membership": "egohygiene/hygiene",
+    "native_collection_rendering": "egohygiene/relay",
+    "provider_writes": "none by this checkpoint",
+    "publication": "each consumer repository"
+  },
+  "canonical_public_source": {
+    "original_observed_at": "2026-12-08T00:13:07Z",
+    "path": "catalog/public-repositories.json",
+    "repository": "egohygiene/hygiene",
+    "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+    "sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201"
+  },
+  "consumer_drafts_observed_at": "2026-12-10T05:28:34.625865+00:00",
+  "fresh_provider_identity_observation": "2026-12-10T05:03:28.408767+00:00",
+  "kind": "bounded-native-intelligence-cohort-review-evidence",
+  "precommit_heads_and_parallel_prs_observed_at": "2026-12-10T05:19:04.178779+00:00",
+  "qualification": {
+    "broad_ci_performance_at": "not-run",
+    "complete_local_files_each": 33,
+    "complete_native_action_and_bundle": "passed-all-three",
+    "hosted_snapshots_uploads_pages_live": "not-run",
+    "hygiene_existing_publication_cases": 8,
+    "local_public_capture_and_native_normalization": "passed",
+    "mandatory_routes_each": 18,
+    "relay_general_validator": "8 unchanged baseline SPDX/README findings",
+    "relay_lifecycle_classes": 26,
+    "static_contextual_html_returns_each": 18,
+    "strict_continuity_and_links": "checked separately before handoff",
+    "workflow_read_only_input_validation": "passed"
+  },
+  "recorded_at": "2026-12-10T05:26:38.991152+00:00",
+  "relay_selection": "05bf31cc932213143fbaa8ba000c78832e8c479d",
+  "rows": [
+    {
+      "canonical_membership": "public-member; complete applicability/eligibility not assessed here",
+      "canonical_repository_id": 1315637988,
+      "delivery": {
+        "actual_model_artifact": "unselected",
+        "canonical_declared_intent": "existing repository-owned custom-domain publisher with strict ADR gate",
+        "declared_publication": "unverified/blocked for this candidate",
+        "live_verification": "not-run",
+        "provider_pages": {
+          "build_type": "workflow",
+          "cname": "hygiene.egohygiene.io",
+          "html_url": "http://hygiene.egohygiene.io/",
+          "https_enforced": false,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "status": null
+        },
+        "source_preparation": "manual workflow configured; not executed on provider by this checkpoint",
+        "upkeep": "manual source path only; cadence/operator acceptance unestablished"
+      },
+      "identity_pack": "unavailable-no-approved-same-subject-record",
+      "native_dashboard": {
+        "browser_and_live": "not-run",
+        "bundle_digest": "sha256:8f16b389c3625eccf4ec696320ab60dbcd0c99a2dd339ff50b4af828efb83601",
+        "executed_steps": 8,
+        "html_documents": 18,
+        "identity_pack": "unavailable-no-same-subject-approved-manifest-model",
+        "local_files": 33,
+        "mandatory_routes": 18,
+        "manifest_sha256": "9127517dec3cb04e399174333c5732b5e44caec154f57e903307a016eb18df8f",
+        "static_contextual_organization_returns": 18,
+        "validation": "passed-existing-composite-Bash-and-final-native-validator"
+      },
+      "remaining_holds": [
+        "Strict existing ADR-0001 authority/publication gate under Hygiene47 remains unresolved.",
+        "New ordinary profile leaves Dependencies uncollected until the separately reviewed exact historical self-owner URL admission repair.",
+        "Actual same-revision provider snapshot/site artifacts, consumer-owned complete site/recovery/live/native browser proof and approved identity remain separate."
+      ],
+      "repository": "egohygiene/hygiene",
+      "represented_source": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+      "source_configuration": {
+        "branch": "feat/native-intelligence-adoption-20261210",
+        "local_commit": "b6095cc42de94981a6c666fc52b64e2cba751977",
+        "owning_review": {
+          "observed_at": "2026-12-10T05:28:34.625865+00:00",
+          "provider_head_at_observation": "e90258a8d1756a3bed69bc9764004fb1606d1b32",
+          "state": "draft",
+          "url": "https://github.com/egohygiene/hygiene/pull/132"
+        },
+        "scope": "Local source/documentation candidate with actual draft reference; native data still represents the original captured base, not a hosted candidate run."
+      },
+      "source_proof": {
+        "capture_receipt_sha256": "4af322f24e584a8c70dcdcbeec4a7d7d0c035f41d2ad12a4ffd61b98064bbd21",
+        "coverage": {
+          "checks": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "filtered"
+          },
+          "decisions": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "deployments": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "git": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:09Z",
+            "reason": "truncated"
+          },
+          "history": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:09Z",
+            "reason": "incomplete"
+          },
+          "issues": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:06Z",
+            "reason": "incomplete"
+          },
+          "pull_requests": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "complete"
+          },
+          "releases": {
+            "collection": "observed_empty",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "complete"
+          },
+          "roadmap": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:09Z",
+            "reason": "complete"
+          }
+        },
+        "native_receipt_sha256": "c194dce07d0ce58a1003710a2bf691884f7e969814617e1adbab13d96393e24a",
+        "observed_at": "2026-12-10T05:07:09Z",
+        "projection_sha256": "8ccb820a3cab7fd0cb9c779d7e7833547796af09e80b7c4a95f4150568e9a0d4",
+        "snapshot_sha256": "75fe474ac4b83eb61205a1e0c93e7ced895e07840b35ae3ab096e272b1f2a215"
+      }
+    },
+    {
+      "canonical_membership": "public-member; complete applicability/eligibility not assessed here",
+      "canonical_repository_id": 1315637967,
+      "delivery": {
+        "actual_model_artifact": "unselected",
+        "canonical_declared_intent": "historical ROADMAP central; native migration explicitly proposed only",
+        "declared_publication": "unverified/blocked for this candidate",
+        "live_verification": "not-run",
+        "provider_pages": {
+          "available": false,
+          "reason": "http404"
+        },
+        "source_preparation": "manual workflow configured; not executed on provider by this checkpoint",
+        "upkeep": "manual source path only; cadence/operator acceptance unestablished"
+      },
+      "identity_pack": "unavailable-no-approved-same-subject-record",
+      "native_dashboard": {
+        "browser_and_live": "not-run",
+        "bundle_digest": "sha256:4d67a451a9e6a84471a0608b4fbaf90f984398e99e124c0afb68cfd8b125a380",
+        "executed_steps": 8,
+        "html_documents": 18,
+        "identity_pack": "unavailable-no-same-subject-approved-manifest-model",
+        "local_files": 33,
+        "mandatory_routes": 18,
+        "manifest_sha256": "35cd8cb9806601ed71c1beae78cd85cfd1258cee6285d9edea11fb47da45f8ca",
+        "static_contextual_organization_returns": 18,
+        "validation": "passed-existing-composite-Bash-and-final-native-validator"
+      },
+      "remaining_holds": [
+        "Holon HOL-Q06 foreign HYG-Q06/IDN-Q06 edges need owner-supported exact external-step mapping; default Roadmap uncollected.",
+        "Provider has_pages false/Pages404; choose/review native profile and configure GitHub Actions Pages before publication.",
+        "Actual same-revision provider snapshot/site artifacts, consumer-owned complete site/recovery/live/native browser proof and approved identity remain separate."
+      ],
+      "repository": "egohygiene/holon",
+      "represented_source": "7de109e2da6f917d648330da9638f53cef65892a",
+      "source_configuration": {
+        "branch": "feat/native-intelligence-adoption-20261210",
+        "local_commit": "6f10d6d973a33f648fe7718f627f163ba5fd15f3",
+        "owning_review": {
+          "observed_at": "2026-12-10T05:28:34.625865+00:00",
+          "provider_head_at_observation": "f52a2631940a4067f1da3afd29d51904b0d55297",
+          "state": "draft",
+          "url": "https://github.com/egohygiene/holon/pull/113"
+        },
+        "scope": "Local source/documentation candidate with actual draft reference; native data still represents the original captured base, not a hosted candidate run."
+      },
+      "source_proof": {
+        "capture_receipt_sha256": "0341624f36d1983da96c7dcc193e39db76dc4e90d66a5d64cda70aafc9617a89",
+        "coverage": {
+          "checks": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:05Z",
+            "reason": "filtered"
+          },
+          "decisions": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "deployments": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "git": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:06Z",
+            "reason": "truncated"
+          },
+          "history": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:06Z",
+            "reason": "incomplete"
+          },
+          "issues": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:04Z",
+            "reason": "incomplete"
+          },
+          "pull_requests": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:04Z",
+            "reason": "complete"
+          },
+          "releases": {
+            "collection": "observed_empty",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:05Z",
+            "reason": "complete"
+          },
+          "roadmap": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          }
+        },
+        "native_receipt_sha256": "f4489eab8f0c1e58ad18d1596b5432a2b118b4591ad127159cd1a56f6029d4f0",
+        "observed_at": "2026-12-10T05:07:06Z",
+        "projection_sha256": "1b56bc4d01d6f6b4c37016844df4c93c02d365c24c6f73c993e46a0e9522bd91",
+        "snapshot_sha256": "5cbd9fc3dd18da9a594fe96ee89de206e2d0752a3aa29bef9c155095a9943c09"
+      }
+    },
+    {
+      "canonical_membership": "public-member; complete applicability/eligibility not assessed here",
+      "canonical_repository_id": 1321918958,
+      "delivery": {
+        "actual_model_artifact": "unselected",
+        "canonical_declared_intent": "historical ROADMAP central; native migration explicitly proposed only",
+        "declared_publication": "unverified/blocked for this candidate",
+        "live_verification": "not-run",
+        "provider_pages": {
+          "available": false,
+          "reason": "http404"
+        },
+        "source_preparation": "manual workflow configured; not executed on provider by this checkpoint",
+        "upkeep": "manual source path only; cadence/operator acceptance unestablished"
+      },
+      "identity_pack": "unavailable-no-approved-same-subject-record",
+      "native_dashboard": {
+        "browser_and_live": "not-run",
+        "bundle_digest": "sha256:2c59e61fd195bbbd740d4a72067aaa4d24be8b11f377dd131a349059fb149c7d",
+        "executed_steps": 8,
+        "html_documents": 18,
+        "identity_pack": "unavailable-no-same-subject-approved-manifest-model",
+        "local_files": 33,
+        "mandatory_routes": 18,
+        "manifest_sha256": "9d68f5d23d49335f05149e036444fd184b3bde2e27145886eb8cf28474d85ca9",
+        "static_contextual_organization_returns": 18,
+        "validation": "passed-existing-composite-Bash-and-final-native-validator"
+      },
+      "remaining_holds": [
+        "Relay REL-Q03 ready contradicts active REL-Q02; original Roadmap denied and default uncollected; unapplied demotion patch independently passes local native canary.",
+        "Provider has_pages false/Pages404; choose/review native profile and configure GitHub Actions Pages before publication.",
+        "Actual same-revision provider snapshot/site artifacts, consumer-owned complete site/recovery/live/native browser proof and approved identity remain separate."
+      ],
+      "repository": "egohygiene/relay",
+      "represented_source": "05bf31cc932213143fbaa8ba000c78832e8c479d",
+      "source_configuration": {
+        "branch": "feat/native-intelligence-adoption-20261210",
+        "local_commit": "513a34572132724d495e5f1b6fc79f67531334b1",
+        "owning_review": {
+          "observed_at": "2026-12-10T05:28:34.625865+00:00",
+          "provider_head_at_observation": "610d45b406e41c27c6fa378b17c255adf83abd4d",
+          "state": "draft",
+          "url": "https://github.com/egohygiene/relay/pull/216"
+        },
+        "scope": "Local source/documentation candidate with actual draft reference; native data still represents the original captured base, not a hosted candidate run."
+      },
+      "source_proof": {
+        "capture_receipt_sha256": "5c9c5d003b16cf6428bb4ccf15b89ba0091ee41019fee2d1b76c8f6ad6de025c",
+        "coverage": {
+          "checks": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:07Z",
+            "reason": "filtered"
+          },
+          "decisions": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "deployments": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          },
+          "git": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "truncated"
+          },
+          "history": {
+            "collection": "partial",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "incomplete"
+          },
+          "issues": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:05Z",
+            "reason": "complete"
+          },
+          "pull_requests": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:07Z",
+            "reason": "complete"
+          },
+          "releases": {
+            "collection": "observed",
+            "freshness": "current",
+            "observed_at": "2026-12-10T05:07:08Z",
+            "reason": "complete"
+          },
+          "roadmap": {
+            "collection": "uncollected",
+            "freshness": "unknown",
+            "observed_at": null,
+            "reason": "not_requested"
+          }
+        },
+        "native_receipt_sha256": "f18fdb3638e7afe3ff7db934eb1ec90a615a508de70be07d6583f397458e5e02",
+        "observed_at": "2026-12-10T05:07:15Z",
+        "projection_sha256": "02f1bdd203a432f04b51fc73e79769c985c817c47092fc4c12b743f4c2f9c028",
+        "snapshot_sha256": "691334d2ee263676287eb44b3733dc855dc981d9609be41d4cf372215bb0575c"
+      }
+    }
+  ],
+  "scope": "Three selected public repository source candidates, not a new catalog/registry, whole-org inventory, completed capability or extended source-only ledger contract."
+}
