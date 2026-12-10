@@ -169,3 +169,5 @@ proof while preserving this historical source-only ledger and projector. New
 provider artifacts, source/host/identity repairs, Pages/recovery/live and upkeep
 remain separate. Hygiene's canonical current public projection supplies membership;
 the cohort matrix is neither a new registry nor completed Pace13/31 acceptance.
+
+The [December 10 review queue](evidence/intelligence-adoption/2026-12-10-review-queue.md) links the twelve draft source slices and their remaining acceptance boundaries.
