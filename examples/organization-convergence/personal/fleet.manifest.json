@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/fleet-convergence-manifest-v1.schema.json",
+  "organization": "example-person",
+  "policy": {
+    "partial_adoption": true,
+    "unit": "repository",
+    "unknown_state": "block",
+    "update_mode": "reviewed-pull-request"
+  },
+  "repositories": [
+    {
+      "current_lock": "private.current.json",
+      "default_branch": "main",
+      "depends_on": [],
+      "desired_lock": "private.desired.json",
+      "foundation_manifest": "private.foundation.json",
+      "holon_plan": null,
+      "lock_path": ".config/pace.lock.json",
+      "repository": "example-person/private",
+      "state": "active"
+    },
+    {
+      "current_lock": "shared.current.json",
+      "default_branch": "main",
+      "depends_on": [
+        "example-person/private"
+      ],
+      "desired_lock": "shared.desired.json",
+      "foundation_manifest": "shared.foundation.json",
+      "holon_plan": null,
+      "lock_path": ".config/pace.lock.json",
+      "repository": "example-person/shared",
+      "state": "active"
+    },
+    {
+      "current_lock": "unavailable.current.json",
+      "default_branch": "main",
+      "depends_on": [],
+      "desired_lock": "unavailable.desired.json",
+      "foundation_manifest": "unavailable.foundation.json",
+      "holon_plan": null,
+      "lock_path": ".config/pace.lock.json",
+      "repository": "example-person/unavailable",
+      "state": "active"
+    }
+  ],
+  "schema": "egohygiene.pace.fleet-convergence-manifest/v1"
+}

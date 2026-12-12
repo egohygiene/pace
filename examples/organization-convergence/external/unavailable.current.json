@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/pace-lock-v1.schema.json",
+  "locks": [
+    {
+      "compatibility": {
+        "accepted_major": 2,
+        "contract": "egohygiene.repository-context/v2",
+        "migration": "not-required",
+        "rollback": "restore-lock-only"
+      },
+      "exception": null,
+      "id": "schema-architecture-context",
+      "kind": "schema",
+      "source": {
+        "digest": {
+          "algorithm": "sha256",
+          "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "locator": "https://github.com/egohygiene/relay",
+        "owner": "egohygiene/hygiene",
+        "reference": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_type": "content-digest",
+        "version": "v1.0.0"
+      },
+      "target": {
+        "generator": null,
+        "management": "consumer-owned",
+        "owner": "example-consumer/unavailable",
+        "path": ".platform/repository-context.json"
+      }
+    }
+  ],
+  "policy": {
+    "max_exception_days": 30,
+    "rollback": "restore-previous-lock-and-owned-targets",
+    "unknown_contract": "fail-closed",
+    "update_mode": "reviewed-pull-request"
+  },
+  "repository": "example-consumer/unavailable",
+  "schema": "egohygiene.pace.lock/v1"
+}

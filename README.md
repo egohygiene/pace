@@ -58,6 +58,14 @@ After review, `propose` prepares one credential-free PR request and `open-pr`
 accepts only an exact candidate tree on the still-current represented commit.
 See the [fleet convergence contract and operator guide](docs/fleet-convergence.md).
 
+## Plan one portable consumer
+
+The proposed [organization source adapter](docs/organization-convergence.md)
+wraps the same drift engine with stable consumer/profile/distribution/catalog
+bindings, including an exact Realm → Observatory → Pace source fixture.
+It produces ordered advisory units and private local output; its alpha format
+has no proposal or application authority.
+
 ## Plan repository-presentation rollout
 
 Pace now owns a read-only, privacy-safe repository-presentation inventory and a

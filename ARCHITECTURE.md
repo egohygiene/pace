@@ -115,6 +115,17 @@ create one non-default branch and pull request only when the remote base still
 equals the represented commit and the local diff exactly equals the reviewed
 allowlist. Merge remains outside the adapter.
 
+## Portable organization source planning
+
+`scripts/plan_organization_convergence.py` admits a single explicit Hygiene
+consumer context, a pinned Realm identity catalog, matched Observatory health
+and repository-bound native manifests/locks/plans. It calls the shared native
+`_build_plan_from_documents` drift/order engine over retained verified bytes.
+The new alpha output preserves source qualification gates and consumer-scoped
+unit IDs; it is rejected by the existing v1 proposal interface. Existing native
+producer contracts and v1 Ego Hygiene defaults retain their identity and scope.
+See [the source checkpoint and remaining gates](docs/organization-convergence.md).
+
 ## Bounded label adoption preview
 
 The [Aether label checkpoint](docs/label-rollout.md) consumes an explicit captured
