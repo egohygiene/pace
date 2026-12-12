@@ -2,6 +2,8 @@
 
 | Contract | Schema identity | File |
 | --- | --- | --- |
+| Organization source inputs | `egohygiene.pace.organization-input/v1alpha1` | [`organization-input.v1alpha1.schema.json`](organization-input.v1alpha1.schema.json) |
+| Organization source plan | `egohygiene.pace.organization-plan/v1alpha1` | [`organization-plan.v1alpha1.schema.json`](organization-plan.v1alpha1.schema.json) |
 | Repository dependency lock | `egohygiene.pace.lock/v1` | [`pace-lock-v1.schema.json`](pace-lock-v1.schema.json) |
 | Fleet convergence manifest | `egohygiene.pace.fleet-convergence-manifest/v1` | [`fleet-convergence-manifest-v1.schema.json`](fleet-convergence-manifest-v1.schema.json) |
 | Fleet convergence plan | `egohygiene.pace.fleet-convergence-plan/v1` | [`fleet-convergence-plan-v1.schema.json`](fleet-convergence-plan-v1.schema.json) |

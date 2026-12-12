@@ -41,6 +41,7 @@ Do not rewrite historical context to fit current understanding. Amend a record f
 - ADR-0002: Preserve repository-local overrides as first-class records
 - ADR-0003: Require reviewable changes for synchronization
 - ADR-0004: Make desired-state locks independently verifiable
+- ADR-0005: Bind organization source planning without extending write authority (proposed)
 
 ## ADR-0001: Separate detection, planning, and application
 
@@ -77,6 +78,15 @@ Do not rewrite historical context to fit current understanding. Amend a record f
 - **Decision:** Define a closed JSON lock contract covering foundation, Aether, workflow, container, site, and schema dependencies. Require immutable references and SHA-256 digests. Validate the lock with a standard-library-only tool that has no network, updater, or write capability. Treat exceptions as approved records with bounded expiry, never as integrity bypasses.
 - **Consequences:** Desired state is reviewable and independently testable before drift or apply exists. The lock duplicates some upstream metadata, and later resolvers must prove that fetched bytes match it. Contract-breaking changes require a new lock schema major and migration.
 - **Reconsider when:** A portable signed manifest standard can express the same repository ownership, compatibility, rollback, and exception semantics without weakening offline validation.
+
+## ADR-0005: Bind organization source planning without extending write authority
+
+- **Status:** Proposed; source checkpoint for review, not human ratification
+- **Date:** 2026-12-07
+- **Context:** Native convergence already owns lock drift, risk and dependency ordering. Portable consumers require a stable profile/distribution/catalog binding without turning declaration validation into adoption authority or combining organizations into one mutation transaction.
+- **Proposal:** Add a closed opt-in source interface around the shared native planner. Admit exact owner contract artifacts and retained native bytes, keep producer identities separate from consumer identity, scope all unit IDs to the represented consumer context, and export a new non-executable alpha schema. Preserve the legacy v1 instance boundary and proposal interface.
+- **Consequences:** One common Realm identity catalog and Hygiene profile can flow through Observatory into Pace. Unsupported native capability mappings and unavailable source artifacts remain visible, while source drift stays useful. This adds an optional JSON Schema runtime dependency and requires an explicitly supplied immutable owner validator source. Real released adoption, candidate verification and recovery remain unqualified.
+- **Reconsider when:** Native owners publish released organization adapters and an authorized private canary supplies candidate and recovery evidence. A later proposal must explicitly version and review any write authority; this source checkpoint cannot grant it.
 
 ## Open decisions
 

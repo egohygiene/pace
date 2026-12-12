@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-10T06:13:10Z'
+  updated_at: '2026-12-12T23:05:02Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -20,6 +20,7 @@ scope:
     only.
   - Three local source commits, actual public captures/native dashboards and explicit source/host/identity holds.
   - Review evidence and next actual artifact handoff; historical source-only ledger/projector remains unchanged.
+  - Preserve merged Pace40 portable single-consumer planner; keep its broader Pace24 acceptance separate.
   excludes:
   - No new registry, automatic fleet scan or complete applicability/organization-total/adoption-percentage assertion.
   - No provider mutation, hosted artifact receipt, Pages deployment, approved pack, cadence or fullPace13/31closure.
@@ -39,6 +40,9 @@ scope:
   - contracts/repository-intelligence-adoption-inputs.v1.lock.json
   - https://github.com/egohygiene/hygiene/blob/ff4abbb19da40e73aeb0a83a9b0b904ef6faabed/catalog/public-repositories.json
   - docs/evidence/intelligence-adoption/2026-12-10-review-queue.md
+  - docs/organization-convergence.md
+  - scripts/plan_organization_convergence.py
+  - https://github.com/egohygiene/pace/issues/24
 work:
   objective: Deliver the next three repository-sized source candidates and authentic native evidence without
     converting preparation into completed roadmap/publication adoption.
@@ -57,9 +61,10 @@ work:
     url: https://github.com/egohygiene/pace/issues/31
   next:
     kind: action
-    id: review-three-native-consumer-slices
-    description: Root reviews/integrates one bounded consumer slice at a time, then authenticates actual source-matched
-      snapshots/site artifacts; resolve remaining host/source/identity and live gates separately.
+    id: qualify-merged-source-cohort-artifacts
+    description: Complete the remaining source integrations, then capture and authenticate actual merged-source
+      seed/site artifacts through existing Relay153 fleet gates; qualify host/source/identity/live evidence
+      separately.
     readiness: ready
     references:
     - https://github.com/egohygiene/pace/issues/31
@@ -67,9 +72,9 @@ work:
     depends_on: []
 state:
   base:
-    revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
+    revision: 438ada759501dff903b5e8176c8b419c9fdf4e19
     ref: refs/heads/main
-    verified_at: '2026-12-10T05:19:04.178779+00:00'
+    verified_at: '2026-12-12T23:05:02Z'
   candidate:
     branch: feat/native-intelligence-cohort-20261210
     revision: null
@@ -80,41 +85,24 @@ state:
     handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-10T06:13:10Z'
-    default_branch_revision: 3ce6b20ba9b4018ef1c0e41685dbbad65b8bd5d8
+    observed_at: '2026-12-12T23:05:02Z'
+    default_branch_revision: 438ada759501dff903b5e8176c8b419c9fdf4e19
     issue_state: open
     pull_request_state: open
-    notes: Root rechecked main3ce6 and open draft41/head88231. This documentation successor adds the dated twelve-draft
-      review queue for ten selected issues; earlier matrix/source proofs retain their original clocks. No hosted
-      artifact, publication or broader issue completion is inferred.
+    notes: Current main438ada7 contains merged Pace40. PR41 is open and ready at e837eea before this local repair;
+      root owns provider writes. Cohort source and shared owner PRs are merged as listed below; Relay217 and
+      Observatory37 remain separate open drafts. The Dec10 queue/matrix retain original bytes, clocks and proofs;
+      this merge creates no hosted artifact or human disposition.
   parallel_changes:
   - provider: github
-    id: egohygiene/pace#40
-    url: https://github.com/egohygiene/pace/pull/40
+    id: egohygiene/relay#217
+    url: https://github.com/egohygiene/relay/pull/217
   - provider: github
-    id: egohygiene/relay#215
-    url: https://github.com/egohygiene/relay/pull/215
-  - provider: github
-    id: egohygiene/relay#153
-    url: https://github.com/egohygiene/relay/issues/153
-  - provider: github
-    id: egohygiene/hygiene#132
-    url: https://github.com/egohygiene/hygiene/pull/132
-  - provider: github
-    id: egohygiene/holon#113
-    url: https://github.com/egohygiene/holon/pull/113
-  - provider: github
-    id: egohygiene/relay#216
-    url: https://github.com/egohygiene/relay/pull/216
-  - provider: github
-    id: egohygiene/observatory#38
-    url: https://github.com/egohygiene/observatory/pull/38
-  - provider: github
-    id: egohygiene/egohygiene.io#183
-    url: https://github.com/egohygiene/egohygiene.io/pull/183
+    id: egohygiene/observatory#37
+    url: https://github.com/egohygiene/observatory/pull/37
 review:
   status: partial
-  reviewed_at: '2026-12-10T05:26:38.991152+00:00'
+  reviewed_at: '2026-12-12T23:05:02Z'
   reviewed_by: Codex
   evidence:
   - command: Canonical membership/numeric identity and fresh provider source/Pages/workflow inspection
@@ -139,6 +127,19 @@ review:
     observed_at: '2026-12-10T05:26:38.991152+00:00'
     notes: Root owns provider writes. No local capture is promoted to an eligible uploaded artifact or complete
       adoption. BroadCI/performance/AT/recovery rehearsal remain separate.
+  - command: Historical Pace40 single-consumer portable planner qualification retained from current main
+    outcome: passed
+    observed_at: '2026-12-07T19:45:28Z'
+    notes: Main records80 tests/7 optional Relay skips,16 focused native-owner cases and retained fictional
+      Org/User source fixtures. This integration preserves those exact production bytes; no planner tests were
+      rerun.
+  - command: Exact-main integration, unchanged production-tree comparison, pinned strict continuity schema and
+      whitespace check
+    outcome: passed
+    observed_at: '2026-12-12T23:05:02Z'
+    notes: Only CONTINUITY conflicted. All incoming planner/workflow/schema/owner/runtime bytes equal current
+      main; all four candidate cohort/queue/adoption documents equal e837eea. Historical source/domain evidence
+      is retained without rerun or retiming.
   environment_limitations:
   - Pace has no rootAGENTS.md in freshmain; existing architecture/continuity/domain guides and user/runtime
     authority were applied.
@@ -146,6 +147,8 @@ review:
     and Holon/RelayPages settings remain explicit.
   - The source-only v1ledger cannot express completion; the new reviewmatrix is not a replacement catalog, extended
     canonical contract or full31closure.
+  - 'Merged Pace40 remains an advisory proposed-alpha planner: no candidate/provider/proposal/apply/merge interface,
+    public fixture admission empty, broader Pace24/private/recovery acceptance open.'
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -176,15 +179,11 @@ Deliver Hygiene/Holon/Relay source candidates and actual local native proof, wit
 
 ## State snapshot
 
-DraftPace41 is now observed open; this containing documentation successor remains self-revision null.
-
-Actual Pace main3ce6 and open31 were refreshed. Three local consumer source commits are recorded in the matrix; actual consumer draftsHygiene132/Holon113/Relay216 are open with time-qualified provider heads, while hosted artifacts/deployment remain unproven. Pace40/Relay215 remain separate open changes. The containing candidate SHA is null.
+Current main `438ada759501dff903b5e8176c8b419c9fdf4e19` contains merged Pace40. PR41 is open and ready at `e837eea593c5ef25adaf7398d7d8aed0d16fc571`; this local continuity repair awaits root integration. Pace31 and broader Pace24 remain open. Cohort source merges do not qualify new provider artifacts, Pages, live delivery or human source review.
 
 ## Completed and material changes
 
-The dated review queue links all twelve draft slices, dependency order, concrete source decisions and remaining hosted v2/artifact work; it is a handoff to the work tracker, not a new ledger.
-
-Added a bounded three-row reviewmatrix/guide from canonical membership, source capture and native results. Each consumer configures a manually selected read-only capture/native build/first-seed workflow;18routes/33localfiles/18staticreturns pass locally. Existing historical ledger/projector and shared policy/publishers remain unchanged.
+The exact Dec10 review queue, cohort matrix/handoff and adoption guide remain unchanged historical evidence. Their twelve-draft description is dated, not current PR status. Incoming Pace40 portable planner source is preserved exactly from main: proposed alpha advisory drift, strict consumer/native bindings, legacy v1 proposal rejection, exclusive0600 private output and no candidate/provider/proposal/apply/merge interface. Its broader Pace24 acceptance and empty public fixture admission remain explicit.
 
 ## Validation and review evidence
 
@@ -192,15 +191,15 @@ See [cohort handoff](docs/evidence/intelligence-adoption/2026-12-10-native-cohor
 
 ## Blockers, risks, unknowns, and deferred work
 
-Hygiene strictADR47 and same-repo historical ownerlink, Holon foreignRoadmap mapping, Relay readiness contradiction, missing approvedpacks and Holon/RelayPages setup remain. Canonicalcentralintent is not silently migrated. Localdata does not mint provider receipts, full source applicability, currentorghealth or complete31acceptance.
+The dated cohort retains its original pins and source observations. Hygiene132 still selects the earlier shared pin with Dependencies=false; the corrected later shared-owner proof does not retime that cohort or resolve the original ADR-0001 human disposition. Holon foreign dependencies, approved identity packs, hosting migration and actual artifact/live/upkeep gates remain owner-bound. Local proofs mint no provider receipts, full applicability or Pace31 acceptance.
 
 ## Next dependency-ready work
 
-Root reviews/integrates one consumer-sized slice at a time, then captures the real mergedsource and authenticates actual seed/site artifacts by exactrun/attempt/ID/digest/expiry. Use existing Relay153fleet handoff, resolve host/source/identity gates, preserve recovery and separately prove live/navigation/upkeep.
+Finish the remaining source integrations, then capture actual merged-source revisions and authenticate seed/site artifacts by exact run/attempt/ID/digest/expiry. Use existing Relay153 fleet gates; qualify host/source/identity, recovery, live returns and upkeep separately. Do not promote local rehearsals or dated cohort observations to new hosted evidence.
 
 ## Parallel changes and reconciliation
 
-Pace40 owns separate organization-convergence work; Relay215 owns shared roadmap qualification and151sharedsource repair is separate. Preserve prior immutable ledgers and source/owner pins. Reconcile rootCONT semantically before combining branches rather than concatenating stale objectives.
+Fresh provider reads confirm merged Pace40, Realm74, Relay215/216/218/219, Identity194, Akashic239, Hygiene132, Holon113, Observatory38 and website183. Relay217 and Observatory37 remain open drafts at this observation. Preserve the portable planner and immutable cohort/queue bytes together; broader portable-platform and artifact/publication acceptance remain separate.
 
 ## Privacy and redaction
 

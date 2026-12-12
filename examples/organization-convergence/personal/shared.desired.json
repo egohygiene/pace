@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/pace-lock-v1.schema.json",
+  "locks": [
+    {
+      "compatibility": {
+        "accepted_major": 2,
+        "contract": "egohygiene.repository-context/v2",
+        "migration": "not-required",
+        "rollback": "restore-lock-only"
+      },
+      "exception": {
+        "approved_by": "fixture-reviewer",
+        "expires_at": "2026-12-20T00:00:00Z",
+        "id": "EXC-2026-001",
+        "issued_at": "2026-12-01T00:00:00Z",
+        "reason": "Fictional bounded native exception preservation proof",
+        "tracking_url": "https://example.invalid/fixture/exception"
+      },
+      "id": "schema-architecture-context",
+      "kind": "schema",
+      "source": {
+        "digest": {
+          "algorithm": "sha256",
+          "value": "9d183d8b0c70573adcd17bbd77fa15a42e2c3142c9a5869c73e3e436d1d07063"
+        },
+        "locator": "https://raw.githubusercontent.com/egohygiene/hygiene/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/catalog/repository-context.json",
+        "owner": "egohygiene/hygiene",
+        "reference": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21",
+        "reference_type": "git-commit",
+        "version": "e296539a8891ba75ebe3f9816fb7aec5c7c1fc21"
+      },
+      "target": {
+        "generator": null,
+        "management": "consumer-owned",
+        "owner": "example-person/shared",
+        "path": ".platform/repository-context.json"
+      }
+    }
+  ],
+  "policy": {
+    "max_exception_days": 30,
+    "rollback": "restore-previous-lock-and-owned-targets",
+    "unknown_contract": "fail-closed",
+    "update_mode": "reviewed-pull-request"
+  },
+  "repository": "example-person/shared",
+  "schema": "egohygiene.pace.lock/v1"
+}

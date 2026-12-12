@@ -38,6 +38,18 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Read the pinned portable declaration owner
+        # actions/checkout v7.0.1; public source only, no execution/adoption authority.
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: egohygiene/hygiene
+          ref: 567ec67757feb259a932a8967af75efc7c6ac681
+          path: .pace-contracts/hygiene
+          persist-credentials: false
+
+      - name: Install source contract validation dependency
+        run: python3 -m pip install --disable-pip-version-check -r requirements-organization.txt
+
       - name: Validate the complete example lock
         run: >-
           python3 scripts/validate_lock.py
@@ -73,6 +85,8 @@ jobs:
             --plan "${plan_path}"
 
       - name: Run adversarial validator tests
+        env:
+          PACE_HYGIENE_SOURCE: ${{ github.workspace }}/.pace-contracts/hygiene
         run: >-
           python3 -m unittest discover
           --start-directory tests
