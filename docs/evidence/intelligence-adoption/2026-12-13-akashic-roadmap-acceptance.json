@@ -1,0 +1,268 @@
+{
+  "schema": "egohygiene.akashic.roadmap-live-acceptance/v1",
+  "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+  "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+  "run": {
+    "id": 49044990654,
+    "attempt": 1,
+    "event": "push",
+    "jobs": [
+      {
+        "id": 150860103971,
+        "name": "Retain read-only Repository Intelligence evidence / Generate Repository Intelligence site artifact",
+        "conclusion": "success"
+      },
+      {
+        "id": 150860104986,
+        "name": "Retain read-only Repository Intelligence evidence / Validate explicit ordinary artifact mode",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105014,
+        "name": "Retain read-only Repository Intelligence evidence / Retain one real normalized public snapshot seed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105326,
+        "name": "Retain read-only Repository Intelligence evidence / Compare an exact retained baseline with a fresh native public capture",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105556,
+        "name": "Retain read-only Repository Intelligence evidence / Retain the exact public fleet handoff",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860482133,
+        "name": "Build and verify composed portal (current)",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861329608,
+        "name": "Deploy through Akashic GitHub Pages",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861404552,
+        "name": "Record receipt and reassert deployment",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861473973,
+        "name": "Verify canonical and fallback publication routes",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "id": 16647365715,
+      "name": "repository-intelligence-snapshot-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:ab817105d699fad9f4de0bb1d4ce64a0768faf9f738dd59ed67beb0b21618e78",
+      "size_in_bytes": 174480,
+      "created_at": "2026-12-13T00:23:14Z",
+      "expires_at": "2027-01-12T00:23:13Z",
+      "expired": false
+    },
+    {
+      "id": 16647266295,
+      "name": "akashic-live-verification-49044990654-1",
+      "digest": "sha256:c6320c9487432691775bee2481b1c0108dc61c8bb270b55354db6d13670f48b6",
+      "size_in_bytes": 1276,
+      "created_at": "2026-12-13T00:24:07Z",
+      "expires_at": "2027-01-12T00:24:06Z",
+      "expired": false
+    },
+    {
+      "id": 16647241015,
+      "name": "github-pages",
+      "digest": "sha256:a93bf8501fd08812c48be6eb47edbb96c1a5fb66d9ccde8f4475458c98ee2f68",
+      "size_in_bytes": 2537973,
+      "created_at": "2026-12-13T00:23:21Z",
+      "expires_at": "2026-12-14T00:23:20Z",
+      "expired": false
+    },
+    {
+      "id": 16647200961,
+      "name": "repository-intelligence-captures-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:5fa4358112015d8a8477eaf5db0538b3338dc1677a6d1985379fed3e8f679e4e",
+      "size_in_bytes": 16863,
+      "created_at": "2026-12-13T00:20:53Z",
+      "expires_at": "2026-12-20T00:20:52Z",
+      "expired": false
+    },
+    {
+      "id": 16647136111,
+      "name": "relay-report-repository-intelligence-v1-49044990654-1",
+      "digest": "sha256:15da500f5618d147a65e4552c0b32323310fab34551ad13ba7cfa964bd957021",
+      "size_in_bytes": 1687,
+      "created_at": "2026-12-13T00:20:29Z",
+      "expires_at": "2027-01-12T00:20:28Z",
+      "expired": false
+    },
+    {
+      "id": 16647121539,
+      "name": "akashic-composed-site-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:983eb4d4c3ef80310421b2ecabfe559849a9912cb092f13e38606fe2bfcf68fa",
+      "size_in_bytes": 2572231,
+      "created_at": "2026-12-13T00:23:17Z",
+      "expires_at": "2027-01-12T00:23:15Z",
+      "expired": false
+    },
+    {
+      "id": 16647071298,
+      "name": "akashic-source-producer-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:a3cb36f27a519a2e6bfb0aa67b74b070fb333cd8c00ae1ff37857787d0f2ebe9",
+      "size_in_bytes": 893,
+      "created_at": "2026-12-13T00:20:54Z",
+      "expires_at": "2027-01-12T00:20:53Z",
+      "expired": false
+    },
+    {
+      "id": 16647011906,
+      "name": "akashic-deployment-provenance-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:2f55c3c2d9d035886bea449af1bb9aba12a880376fef197bb42fd449527b66b7",
+      "size_in_bytes": 2578721,
+      "created_at": "2026-12-13T00:23:19Z",
+      "expires_at": "2027-01-12T00:23:18Z",
+      "expired": false
+    },
+    {
+      "id": 16646852060,
+      "name": "akashic-deployment-receipt-49044990654-1",
+      "digest": "sha256:5564d8a2188aace19976225a749b517865543ab9ac9c5487b94186e69d4df764",
+      "size_in_bytes": 1346,
+      "created_at": "2026-12-13T00:23:50Z",
+      "expires_at": "2027-01-12T00:23:50Z",
+      "expired": false
+    },
+    {
+      "id": 16646792075,
+      "name": "repository-intelligence-site-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:e9c687217b56203745912fefba28701fc7ceaf03ca11df4d2f2b6b539468e34b",
+      "size_in_bytes": 301392,
+      "created_at": "2026-12-13T00:20:28Z",
+      "expires_at": "2027-01-12T00:20:26Z",
+      "expired": false
+    },
+    {
+      "id": 16646687857,
+      "name": "akashic-composition-evidence-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:039d9ef96cf0083af1a04f60d973b91aa672e6bb52a2f4050c0522a9aaaf8329",
+      "size_in_bytes": 5182,
+      "created_at": "2026-12-13T00:23:18Z",
+      "expires_at": "2027-01-12T00:23:17Z",
+      "expired": false
+    },
+    {
+      "id": 16646439575,
+      "name": "repository-intelligence-compare-receipt-v1-1320228396-49044990654-1",
+      "digest": "sha256:27c356d26e3442c4774e6a6fd3ec64531eaf70bf3b08a1131c5ba4ef0a385635",
+      "size_in_bytes": 922,
+      "created_at": "2026-12-13T00:23:15Z",
+      "expires_at": "2027-01-12T00:23:14Z",
+      "expired": false
+    }
+  ],
+  "qualification": {
+    "public_exact_bytes_files": 34,
+    "desktop_dark": true,
+    "mobile_light": true,
+    "mobile_nojs": true,
+    "narrow_320_nojs": true,
+    "keyboard": true,
+    "source_hrefs": 5,
+    "errors": 0,
+    "canonical_routes": 19,
+    "redirect_only_fallbacks": 19,
+    "preserved_consumer_files": 72,
+    "preserved_consumer_routes": 6,
+    "roadmap_intent": "stale",
+    "egolint_conformance": "incomplete",
+    "bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+    "manifest_sha256": "12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd",
+    "composed_site_digest": "sha256:75e96e611ff26aea34b90b37001fd35065a71abd94840670ef4cf03bab93f813"
+  },
+  "boundaries": {
+    "Search42": "paused",
+    "Identity235": "human source/rights/usage gate held",
+    "rollback": "fixed consumer cfa0cb3a948cf57eac9503604c5d19fa42178b2b; generator55587de4ff322931d401e964f5af0716633dd675; digest sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28; no rollback deployment selected",
+    "compare": "snapshot seed upload success; baseline missing and comparison unavailable retained"
+  },
+  "verified_archive_digests": {
+    "16647200961": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:5fa4358112015d8a8477eaf5db0538b3338dc1677a6d1985379fed3e8f679e4e"
+    },
+    "16647071298": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:a3cb36f27a519a2e6bfb0aa67b74b070fb333cd8c00ae1ff37857787d0f2ebe9"
+    },
+    "16647365715": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:ab817105d699fad9f4de0bb1d4ce64a0768faf9f738dd59ed67beb0b21618e78"
+    },
+    "16647121539": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:983eb4d4c3ef80310421b2ecabfe559849a9912cb092f13e38606fe2bfcf68fa"
+    },
+    "16646687857": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:039d9ef96cf0083af1a04f60d973b91aa672e6bb52a2f4050c0522a9aaaf8329"
+    },
+    "16646439575": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:27c356d26e3442c4774e6a6fd3ec64531eaf70bf3b08a1131c5ba4ef0a385635"
+    },
+    "16646852060": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:5564d8a2188aace19976225a749b517865543ab9ac9c5487b94186e69d4df764"
+    },
+    "16647266295": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:c6320c9487432691775bee2481b1c0108dc61c8bb270b55354db6d13670f48b6"
+    }
+  },
+  "local_evidence_hashes": {
+    "browser-live-acceptance.json": "2a9a7eea1a36025bf81a3b57bd0138ccbd4fb64286683508763cd6d8155751cb",
+    "provider-49044990654/public-bytes.json": "4689d704f053c737fd76db1d13b9c2fe2740101a55d93b630ebce2b9f6414167",
+    "provider-49044990654/composed/intelligence/provenance.json": "3283f413f1fef88d15774459db7ea32a4638c1b7048993f7766722baf9941dca",
+    "provider-49044990654/snapshot/snapshot.json": "e51e8a75d670868478eb768dd138478b5daaa3d454c7e0eb5e0bb234d44b094e",
+    "provider-49044990654/snapshot/projection.json": "11be4995492b00ea3a23ce4eb3ff24be135c7119f5e29e8b605918d58b0fe0c7"
+  },
+  "read_only_pr_rollback": {
+    "run_id": 49044960078,
+    "attempt": 1,
+    "job_id": 150860305298,
+    "conclusion": "success",
+    "represented_pr_merge_source": "e4ca6e3afcb379cb2da3f89c4c5e79ddccfe60a8",
+    "artifact_id": 16646354833,
+    "archive_sha256": "de5682cd42b6a4b7001d71dea9550961e7a54c64ac7fea113578b6354304166a",
+    "expires_at": "2027-01-12T00:20:23Z",
+    "evidence": {
+      "canonical_url": "https://akashic.egohygiene.io/",
+      "conclusion": "success",
+      "expected_site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28",
+      "inventory_order": "python-path-components-v1",
+      "last_known_good_run": 35400101977,
+      "recovery_run": {
+        "attempt": 1,
+        "id": 49044960078
+      },
+      "relay_revision": "55587de4ff322931d401e964f5af0716633dd675",
+      "repository": "egohygiene/akashic",
+      "rollback_revision": "cfa0cb3a948cf57eac9503604c5d19fa42178b2b",
+      "schema": "egohygiene.akashic.repository-intelligence-rollback/v1",
+      "schema_version": 1,
+      "site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28"
+    },
+    "publication": "skipped by PR gates"
+  },
+  "independent_quality": {
+    "run_id": 49044959846,
+    "conclusion": "failure",
+    "step": "Verify content translation review and discovery pilot",
+    "reason": "Localization report differs from research/search/results/localization-discovery-v1.json; regenerate and review intentionally.",
+    "roadmap_scope": "Unrelated discovery-report refresh remains separate; all publisher/build/deploy/live acceptance passed."
+  }
+}
